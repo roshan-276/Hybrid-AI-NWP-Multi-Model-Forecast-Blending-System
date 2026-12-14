@@ -1,5 +1,4 @@
 # Hybrid-AI-NWP-Multi-Model-Forecast-Blending-System
-# Hybrid AI-NWP Multi-Model Forecast Blending System
 
 ## Project Overview
 
